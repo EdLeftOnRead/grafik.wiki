@@ -1,1 +1,1 @@
-![image](<img width="1091" height="637" alt="image" src="https://github.com/user-attachments/assets/d368b0d8-4ef3-4bf6-80f5-114fbb174f34" />)
+<img width="1091" height="637" alt="Screenshot 2025-07-29 060304" src="https://github.com/user-attachments/assets/20791702-c7c6-49b8-b5ea-fc0d8eeea4d6" />
